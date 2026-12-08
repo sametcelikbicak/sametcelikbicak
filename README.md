@@ -62,12 +62,12 @@ I possess extensive experience in software development. I have developed web (fr
 ### 📊 &nbsp;Recent Activity &nbsp; 👨‍💻
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#532](https://github.com/rolecraft-sh/rolecraft/pull/532) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-2. 💪 Opened PR [#532](https://github.com/rolecraft-sh/rolecraft/pull/532) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-3. 🚀 Published release [Release v2.6.3](https://github.com/rolecraft-sh/rolecraft/releases/tag/v2.6.3) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-4. 🎉 Merged PR [#531](https://github.com/rolecraft-sh/rolecraft/pull/531) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-5. 💪 Opened PR [#531](https://github.com/rolecraft-sh/rolecraft/pull/531) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-6. 💪 Opened PR [#1065](https://github.com/awesome-opencode/awesome-opencode/pull/1065) in [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode)
-7. 🚀 Published release [Release v2.0.1](https://github.com/sametcelikbicak/opencode-team/releases/tag/v2.0.1) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
-8. 🎉 Merged PR [#134](https://github.com/sametcelikbicak/opencode-team/pull/134) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
+1. 🎉 Merged PR [#123](https://github.com/sametcelikbicak/web-site/pull/123) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
+2. 💪 Opened PR [#123](https://github.com/sametcelikbicak/web-site/pull/123) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
+3. 🎉 Merged PR [#122](https://github.com/sametcelikbicak/web-site/pull/122) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
+4. 💪 Opened PR [#122](https://github.com/sametcelikbicak/web-site/pull/122) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
+5. 🎉 Merged PR [#532](https://github.com/rolecraft-sh/rolecraft/pull/532) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+6. 💪 Opened PR [#532](https://github.com/rolecraft-sh/rolecraft/pull/532) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+7. 🚀 Published release [Release v2.6.3](https://github.com/rolecraft-sh/rolecraft/releases/tag/v2.6.3) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+8. 🎉 Merged PR [#531](https://github.com/rolecraft-sh/rolecraft/pull/531) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
 <!--END_SECTION:activity-->
