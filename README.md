@@ -62,12 +62,12 @@ I possess extensive experience in software development. I have developed web (fr
 ### 📊 &nbsp;Recent Activity &nbsp; 👨‍💻
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#123](https://github.com/sametcelikbicak/web-site/pull/123) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
-2. 💪 Opened PR [#123](https://github.com/sametcelikbicak/web-site/pull/123) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
-3. 🎉 Merged PR [#122](https://github.com/sametcelikbicak/web-site/pull/122) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
-4. 💪 Opened PR [#122](https://github.com/sametcelikbicak/web-site/pull/122) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
-5. 🎉 Merged PR [#532](https://github.com/rolecraft-sh/rolecraft/pull/532) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-6. 💪 Opened PR [#532](https://github.com/rolecraft-sh/rolecraft/pull/532) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-7. 🚀 Published release [Release v2.6.3](https://github.com/rolecraft-sh/rolecraft/releases/tag/v2.6.3) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-8. 🎉 Merged PR [#531](https://github.com/rolecraft-sh/rolecraft/pull/531) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+1. 🔒 Closed issue [#237](https://github.com/tandpfun/skill-icons/issues/237) in [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons)
+2. 🗣 Commented on [#237](https://github.com/tandpfun/skill-icons/issues/237#issuecomment-7619081359) in [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons)
+3. 🎉 Merged PR [#123](https://github.com/sametcelikbicak/web-site/pull/123) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
+4. 💪 Opened PR [#123](https://github.com/sametcelikbicak/web-site/pull/123) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
+5. 🎉 Merged PR [#122](https://github.com/sametcelikbicak/web-site/pull/122) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
+6. 💪 Opened PR [#122](https://github.com/sametcelikbicak/web-site/pull/122) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
+7. 🎉 Merged PR [#532](https://github.com/rolecraft-sh/rolecraft/pull/532) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+8. 💪 Opened PR [#532](https://github.com/rolecraft-sh/rolecraft/pull/532) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
 <!--END_SECTION:activity-->
