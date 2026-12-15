@@ -62,12 +62,12 @@ I possess extensive experience in software development. I have developed web (fr
 ### 📊 &nbsp;Recent Activity &nbsp; 👨‍💻
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#237](https://github.com/tandpfun/skill-icons/issues/237) in [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons)
-2. 🗣 Commented on [#237](https://github.com/tandpfun/skill-icons/issues/237#issuecomment-7619081359) in [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons)
-3. 🎉 Merged PR [#123](https://github.com/sametcelikbicak/web-site/pull/123) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
-4. 💪 Opened PR [#123](https://github.com/sametcelikbicak/web-site/pull/123) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
-5. 🎉 Merged PR [#122](https://github.com/sametcelikbicak/web-site/pull/122) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
-6. 💪 Opened PR [#122](https://github.com/sametcelikbicak/web-site/pull/122) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
-7. 🎉 Merged PR [#532](https://github.com/rolecraft-sh/rolecraft/pull/532) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-8. 💪 Opened PR [#532](https://github.com/rolecraft-sh/rolecraft/pull/532) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+1. 🗣 Commented on [#14](https://github.com/salihcantekin/rbs/pull/14#issuecomment-7702785045) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
+2. 🗣 Commented on [#16](https://github.com/salihcantekin/rbs/pull/16#issuecomment-7707953211) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
+3. 🗣 Commented on [#16](https://github.com/salihcantekin/rbs/pull/16#issuecomment-7707755160) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
+4. 🗣 Commented on [#13](https://github.com/salihcantekin/rbs/pull/13#issuecomment-7702789851) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
+5. 💪 Opened PR [#13](https://github.com/salihcantekin/rbs/pull/13) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
+6. 🔒 Closed issue [#237](https://github.com/tandpfun/skill-icons/issues/237) in [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons)
+7. 🗣 Commented on [#237](https://github.com/tandpfun/skill-icons/issues/237#issuecomment-7619081359) in [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons)
+8. 🎉 Merged PR [#123](https://github.com/sametcelikbicak/web-site/pull/123) in [sametcelikbicak/web-site](https://github.com/sametcelikbicak/web-site)
 <!--END_SECTION:activity-->
