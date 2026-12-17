@@ -62,12 +62,12 @@ I possess extensive experience in software development. I have developed web (fr
 ### 📊 &nbsp;Recent Activity &nbsp; 👨‍💻
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#21](https://github.com/salihcantekin/rbs/pull/21#issuecomment-7732996849) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
-2. 🗣 Commented on [#14](https://github.com/salihcantekin/rbs/pull/14#issuecomment-7702785045) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
-3. 🗣 Commented on [#16](https://github.com/salihcantekin/rbs/pull/16#issuecomment-7707953211) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
-4. 🗣 Commented on [#16](https://github.com/salihcantekin/rbs/pull/16#issuecomment-7707755160) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
-5. 🗣 Commented on [#13](https://github.com/salihcantekin/rbs/pull/13#issuecomment-7702789851) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
-6. 💪 Opened PR [#13](https://github.com/salihcantekin/rbs/pull/13) in [salihcantekin/rbs](https://github.com/salihcantekin/rbs)
-7. 🔒 Closed issue [#237](https://github.com/tandpfun/skill-icons/issues/237) in [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons)
-8. 🗣 Commented on [#237](https://github.com/tandpfun/skill-icons/issues/237#issuecomment-7619081359) in [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons)
+1. 🔒 Closed issue [#25](https://github.com/rolecraft-sh/rolecraft-vscode/issues/25) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
+2. 🔒 Closed issue [#24](https://github.com/rolecraft-sh/rolecraft-vscode/issues/24) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
+3. 🔒 Closed issue [#23](https://github.com/rolecraft-sh/rolecraft-vscode/issues/23) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
+4. 🔒 Closed issue [#22](https://github.com/rolecraft-sh/rolecraft-vscode/issues/22) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
+5. ℹ️ Unassigned issue [#25](https://github.com/rolecraft-sh/rolecraft-vscode/issues/25) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
+6. ℹ️ Unassigned issue [#23](https://github.com/rolecraft-sh/rolecraft-vscode/issues/23) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
+7. ℹ️ Unassigned issue [#24](https://github.com/rolecraft-sh/rolecraft-vscode/issues/24) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
+8. ℹ️ Unassigned issue [#22](https://github.com/rolecraft-sh/rolecraft-vscode/issues/22) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
 <!--END_SECTION:activity-->
