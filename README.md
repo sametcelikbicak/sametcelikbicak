@@ -62,12 +62,12 @@ I possess extensive experience in software development. I have developed web (fr
 ### 📊 &nbsp;Recent Activity &nbsp; 👨‍💻
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#25](https://github.com/rolecraft-sh/rolecraft-vscode/issues/25) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
-2. 🔒 Closed issue [#24](https://github.com/rolecraft-sh/rolecraft-vscode/issues/24) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
-3. 🔒 Closed issue [#23](https://github.com/rolecraft-sh/rolecraft-vscode/issues/23) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
-4. 🔒 Closed issue [#22](https://github.com/rolecraft-sh/rolecraft-vscode/issues/22) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
-5. ℹ️ Unassigned issue [#25](https://github.com/rolecraft-sh/rolecraft-vscode/issues/25) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
-6. ℹ️ Unassigned issue [#23](https://github.com/rolecraft-sh/rolecraft-vscode/issues/23) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
-7. ℹ️ Unassigned issue [#24](https://github.com/rolecraft-sh/rolecraft-vscode/issues/24) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
-8. ℹ️ Unassigned issue [#22](https://github.com/rolecraft-sh/rolecraft-vscode/issues/22) in [rolecraft-sh/rolecraft-vscode](https://github.com/rolecraft-sh/rolecraft-vscode)
+1. 🚀 Published release [Release v2.6.4](https://github.com/rolecraft-sh/rolecraft/releases/tag/v2.6.4) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+2. 🎉 Merged PR [#540](https://github.com/rolecraft-sh/rolecraft/pull/540) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+3. 💪 Opened PR [#540](https://github.com/rolecraft-sh/rolecraft/pull/540) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+4. 🎉 Merged PR [#138](https://github.com/sametcelikbicak/opencode-team/pull/138) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
+5. 💪 Opened PR [#138](https://github.com/sametcelikbicak/opencode-team/pull/138) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
+6. 🚀 Published release [Release v2.0.2](https://github.com/sametcelikbicak/opencode-team/releases/tag/v2.0.2) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
+7. 🎉 Merged PR [#137](https://github.com/sametcelikbicak/opencode-team/pull/137) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
+8. 💪 Opened PR [#137](https://github.com/sametcelikbicak/opencode-team/pull/137) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
 <!--END_SECTION:activity-->
