@@ -62,12 +62,12 @@ I possess extensive experience in software development. I have developed web (fr
 ### 📊 &nbsp;Recent Activity &nbsp; 👨‍💻
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Release v2.6.4](https://github.com/rolecraft-sh/rolecraft/releases/tag/v2.6.4) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-2. 🎉 Merged PR [#540](https://github.com/rolecraft-sh/rolecraft/pull/540) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-3. 💪 Opened PR [#540](https://github.com/rolecraft-sh/rolecraft/pull/540) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
-4. 🎉 Merged PR [#138](https://github.com/sametcelikbicak/opencode-team/pull/138) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
-5. 💪 Opened PR [#138](https://github.com/sametcelikbicak/opencode-team/pull/138) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
-6. 🚀 Published release [Release v2.0.2](https://github.com/sametcelikbicak/opencode-team/releases/tag/v2.0.2) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
-7. 🎉 Merged PR [#137](https://github.com/sametcelikbicak/opencode-team/pull/137) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
-8. 💪 Opened PR [#137](https://github.com/sametcelikbicak/opencode-team/pull/137) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
+1. 🔒 Closed issue [#541](https://github.com/rolecraft-sh/rolecraft/issues/541) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+2. 🗣 Commented on [#542](https://github.com/rolecraft-sh/rolecraft/pull/542#issuecomment-8145662385) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+3. 🚀 Published release [Release v2.6.4](https://github.com/rolecraft-sh/rolecraft/releases/tag/v2.6.4) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+4. 🎉 Merged PR [#540](https://github.com/rolecraft-sh/rolecraft/pull/540) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+5. 💪 Opened PR [#540](https://github.com/rolecraft-sh/rolecraft/pull/540) in [rolecraft-sh/rolecraft](https://github.com/rolecraft-sh/rolecraft)
+6. 🎉 Merged PR [#138](https://github.com/sametcelikbicak/opencode-team/pull/138) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
+7. 💪 Opened PR [#138](https://github.com/sametcelikbicak/opencode-team/pull/138) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
+8. 🚀 Published release [Release v2.0.2](https://github.com/sametcelikbicak/opencode-team/releases/tag/v2.0.2) in [sametcelikbicak/opencode-team](https://github.com/sametcelikbicak/opencode-team)
 <!--END_SECTION:activity-->
